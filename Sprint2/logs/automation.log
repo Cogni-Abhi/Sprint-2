@@ -1,0 +1,582 @@
+2025-07-25 17:32:28.797 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:28.803 [main] INFO  CucumberHooks - Scenario: Validate Required Fields: Customer Name using valid input
+2025-07-25 17:32:29.751 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:29.752 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:30.067 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:30.067 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:30.133 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:30.135 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:30.136 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:30.369 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:30.773 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:30.773 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:30.794 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:30.795 [main] INFO  CucumberHooks - Scenario ended: Validate Required Fields: Customer Name using valid input
+2025-07-25 17:32:30.795 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:30.888 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:30.888 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:30.894 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:30.894 [main] INFO  CucumberHooks - Scenario: Validate Required Field: Customer Name using invalid input
+2025-07-25 17:32:31.491 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:31.492 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:31.814 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:31.814 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:31.818 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:31.819 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:31.819 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:31.832 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:32.149 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:32.149 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:32.164 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:32.164 [main] INFO  CucumberHooks - Scenario ended: Validate Required Field: Customer Name using invalid input
+2025-07-25 17:32:32.164 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:32.263 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:32.263 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:32.266 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:32.266 [main] INFO  CucumberHooks - Scenario: Validate Required Field: Invoice Number with valid input
+2025-07-25 17:32:32.925 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:32.926 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:33.417 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:33.417 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:33.422 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:33.424 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:33.424 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:33.437 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:33.810 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:33.811 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:33.824 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:33.825 [main] INFO  CucumberHooks - Scenario ended: Validate Required Field: Invoice Number with valid input
+2025-07-25 17:32:33.825 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:33.914 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:33.914 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:33.916 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:33.917 [main] INFO  CucumberHooks - Scenario: Validate Required Field: Invoice Number with invalid input
+2025-07-25 17:32:34.595 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:34.595 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:34.887 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:34.887 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:34.891 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:34.891 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:34.892 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:34.901 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:35.248 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:35.248 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:35.261 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:35.261 [main] INFO  CucumberHooks - Scenario ended: Validate Required Field: Invoice Number with invalid input
+2025-07-25 17:32:35.262 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:35.356 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:35.357 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:35.359 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:35.359 [main] INFO  CucumberHooks - Scenario: Validate Optional Field: Mobile Number with valid input
+2025-07-25 17:32:36.060 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:36.060 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:36.345 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:36.345 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:36.349 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:36.350 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:36.350 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:36.356 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:36.818 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:36.819 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:36.833 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:36.833 [main] INFO  CucumberHooks - Scenario ended: Validate Optional Field: Mobile Number with valid input
+2025-07-25 17:32:36.833 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:36.907 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:36.907 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:36.910 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:36.910 [main] INFO  CucumberHooks - Scenario: Validate Optional Field: Mobile Number with invalid input
+2025-07-25 17:32:37.495 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:37.495 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:37.757 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:37.757 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:37.761 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:37.761 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:37.761 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:37.766 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:38.061 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:38.061 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:38.077 [main] DEBUG CucumberHooks - Step finished: FAILED
+2025-07-25 17:32:38.077 [main] INFO  CucumberHooks - Scenario ended: Validate Optional Field: Mobile Number with invalid input
+2025-07-25 17:32:38.077 [main] INFO  CucumberHooks - Final Status: FAILED
+2025-07-25 17:32:38.077 [main] WARN  CucumberHooks - Scenario failed. Capturing screenshot...
+2025-07-25 17:32:38.123 [main] INFO  CucumberHooks - Screenshot attached.
+2025-07-25 17:32:38.210 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:38.210 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:38.213 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:38.213 [main] INFO  CucumberHooks - Scenario: Validate Optional Field: Mobile Number without input
+2025-07-25 17:32:38.812 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:38.812 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:39.134 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:39.134 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:39.137 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:39.137 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:39.137 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:39.144 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:39.451 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:39.451 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:39.464 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:39.464 [main] INFO  CucumberHooks - Scenario ended: Validate Optional Field: Mobile Number without input
+2025-07-25 17:32:39.464 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:39.591 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:39.591 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:39.592 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:39.593 [main] INFO  CucumberHooks - Scenario: Validate Required Fields: Amount using valid input
+2025-07-25 17:32:40.255 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:40.255 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:40.551 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:40.551 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:40.555 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:40.555 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:40.555 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:40.560 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:40.875 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:40.875 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:40.889 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:40.889 [main] INFO  CucumberHooks - Scenario ended: Validate Required Fields: Amount using valid input
+2025-07-25 17:32:40.889 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:40.968 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:40.968 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:40.971 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:40.971 [main] INFO  CucumberHooks - Scenario: Validate Required Fields: Amount using invalid input
+2025-07-25 17:32:41.616 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:41.617 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:41.919 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:41.919 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:41.922 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:41.922 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:41.922 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:41.927 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:42.222 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:42.222 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:42.235 [main] DEBUG CucumberHooks - Step finished: FAILED
+2025-07-25 17:32:42.235 [main] INFO  CucumberHooks - Scenario ended: Validate Required Fields: Amount using invalid input
+2025-07-25 17:32:42.235 [main] INFO  CucumberHooks - Final Status: FAILED
+2025-07-25 17:32:42.235 [main] WARN  CucumberHooks - Scenario failed. Capturing screenshot...
+2025-07-25 17:32:42.271 [main] INFO  CucumberHooks - Screenshot attached.
+2025-07-25 17:32:42.331 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:42.331 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:42.333 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:42.333 [main] INFO  CucumberHooks - Scenario: Validate Required Fields: Amount using empty input
+2025-07-25 17:32:42.962 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:42.962 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:43.274 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:43.274 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:43.277 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:43.277 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:43.277 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:43.282 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:43.590 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:43.590 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:43.613 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:43.613 [main] INFO  CucumberHooks - Scenario ended: Validate Required Fields: Amount using empty input
+2025-07-25 17:32:43.613 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:43.708 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:43.708 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:43.710 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:43.710 [main] INFO  CucumberHooks - Scenario: Validate Optional Field – Comments with comment entered
+2025-07-25 17:32:44.440 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:44.441 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:44.884 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:44.884 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:44.887 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:44.887 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:44.888 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:44.891 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:45.191 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:45.191 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:45.205 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:45.205 [main] INFO  CucumberHooks - Scenario ended: Validate Optional Field – Comments with comment entered
+2025-07-25 17:32:45.205 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:45.265 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:45.265 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:45.268 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:45.268 [main] INFO  CucumberHooks - Scenario: Validate Optional Field – Comments with empty input
+2025-07-25 17:32:45.922 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:45.922 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:46.237 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:46.237 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:46.241 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:46.241 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:46.241 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:46.245 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:46.575 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:46.577 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:46.587 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:46.587 [main] INFO  CucumberHooks - Scenario ended: Validate Optional Field – Comments with empty input
+2025-07-25 17:32:46.587 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:46.652 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:46.652 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:46.654 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:46.654 [main] INFO  CucumberHooks - Scenario: Validate Status Selection with a status selected
+2025-07-25 17:32:47.312 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:47.312 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:47.631 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:47.631 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:47.634 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:47.634 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:47.634 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:47.639 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:47.926 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:47.927 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:47.939 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:47.939 [main] INFO  CucumberHooks - Scenario ended: Validate Status Selection with a status selected
+2025-07-25 17:32:47.939 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:48.038 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:48.038 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:48.039 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:48.039 [main] INFO  CucumberHooks - Scenario: Validate Status Selection with empty selection
+2025-07-25 17:32:48.654 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:48.654 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:48.997 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:48.997 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:48.999 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:49.000 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:49.000 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:49.004 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:49.275 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:49.275 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:49.286 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:49.286 [main] INFO  CucumberHooks - Scenario ended: Validate Status Selection with empty selection
+2025-07-25 17:32:49.286 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:49.397 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:49.397 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:49.399 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:49.399 [main] INFO  CucumberHooks - Scenario: Validate Category Selection with a category selected
+2025-07-25 17:32:50.211 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:50.212 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:50.520 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:50.520 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:50.524 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:50.525 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:50.525 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:50.532 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:50.944 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:50.944 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:50.961 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:50.962 [main] INFO  CucumberHooks - Scenario ended: Validate Category Selection with a category selected
+2025-07-25 17:32:50.962 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:51.047 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:51.047 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:51.051 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:51.051 [main] INFO  CucumberHooks - Scenario: Validate Category Selection with no category selected
+2025-07-25 17:32:51.685 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:51.686 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:51.982 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:51.982 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:51.990 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:51.990 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:51.992 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:51.998 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:52.308 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:52.308 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:52.326 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:52.326 [main] INFO  CucumberHooks - Scenario ended: Validate Category Selection with no category selected
+2025-07-25 17:32:52.326 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:52.423 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:52.423 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:52.427 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:52.427 [main] INFO  CucumberHooks - Scenario: Validate Confirm Success Message on Submission
+2025-07-25 17:32:53.046 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:53.046 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:53.421 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:53.421 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:53.423 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:53.423 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:53.423 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:53.435 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:53.763 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:53.763 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:53.781 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:53.782 [main] INFO  CucumberHooks - Scenario ended: Validate Confirm Success Message on Submission
+2025-07-25 17:32:53.782 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:53.860 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:53.860 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:53.864 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:53.864 [main] INFO  CucumberHooks - Scenario: Validate Formats : Selecting one user type
+2025-07-25 17:32:54.516 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:54.516 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:54.818 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:54.818 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:54.823 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:54.823 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:54.824 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:54.831 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:55.149 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:55.149 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:55.164 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:55.164 [main] INFO  CucumberHooks - Scenario ended: Validate Formats : Selecting one user type
+2025-07-25 17:32:55.164 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:55.366 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:55.367 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:55.371 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:55.371 [main] INFO  CucumberHooks - Scenario: Validate Format : Selecting multiple user types
+2025-07-25 17:32:56.048 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:56.049 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:56.459 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:56.459 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:56.462 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:56.463 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:56.463 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:56.469 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:56.812 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:56.812 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:56.825 [main] DEBUG CucumberHooks - Step finished: FAILED
+2025-07-25 17:32:56.825 [main] INFO  CucumberHooks - Scenario ended: Validate Format : Selecting multiple user types
+2025-07-25 17:32:56.825 [main] INFO  CucumberHooks - Final Status: FAILED
+2025-07-25 17:32:56.825 [main] WARN  CucumberHooks - Scenario failed. Capturing screenshot...
+2025-07-25 17:32:56.871 [main] INFO  CucumberHooks - Screenshot attached.
+2025-07-25 17:32:57.024 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:57.024 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:57.025 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:57.025 [main] INFO  CucumberHooks - Scenario: Validate Format: No user type selected
+2025-07-25 17:32:57.679 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:57.679 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:58.102 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:58.102 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:58.106 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:58.107 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:58.107 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:58.115 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:58.379 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:58.380 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:58.391 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:58.391 [main] INFO  CucumberHooks - Scenario ended: Validate Format: No user type selected
+2025-07-25 17:32:58.391 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:58.447 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:58.447 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:58.455 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:58.455 [main] INFO  CucumberHooks - Scenario: Selected Items Validation
+2025-07-25 17:32:59.066 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:32:59.066 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:59.526 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:59.527 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:59.531 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:32:59.532 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:32:59.532 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:32:59.537 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:32:59.649 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:59.649 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:32:59.669 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:32:59.669 [main] INFO  CucumberHooks - Scenario ended: Selected Items Validation
+2025-07-25 17:32:59.669 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:32:59.748 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:32:59.748 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:32:59.749 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:32:59.749 [main] INFO  CucumberHooks - Scenario: Validate quantity format : Valid numeric input within stock limit
+2025-07-25 17:33:00.364 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:00.365 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:00.658 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:00.658 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:00.673 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:00.673 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:00.676 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:00.681 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:00.803 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:00.803 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:05.997 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:05.997 [main] INFO  CucumberHooks - Scenario ended: Validate quantity format : Valid numeric input within stock limit
+2025-07-25 17:33:05.997 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:33:06.103 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:06.103 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:06.105 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:06.106 [main] INFO  CucumberHooks - Scenario: Validate quantity format : Invalid input
+2025-07-25 17:33:06.715 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:06.715 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:07.583 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:07.584 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:07.589 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:07.590 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:07.591 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:07.603 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:07.714 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:07.714 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:12.943 [main] DEBUG CucumberHooks - Step finished: FAILED
+2025-07-25 17:33:12.943 [main] INFO  CucumberHooks - Scenario ended: Validate quantity format : Invalid input
+2025-07-25 17:33:12.943 [main] INFO  CucumberHooks - Final Status: FAILED
+2025-07-25 17:33:12.943 [main] WARN  CucumberHooks - Scenario failed. Capturing screenshot...
+2025-07-25 17:33:12.970 [main] INFO  CucumberHooks - Screenshot attached.
+2025-07-25 17:33:13.082 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:13.082 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:13.086 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:13.086 [main] INFO  CucumberHooks - Scenario: Validate quantity format : Entry value beyond available stock
+2025-07-25 17:33:13.727 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:13.727 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:14.018 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:14.018 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:14.020 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:14.020 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:14.021 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:14.045 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:14.169 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:14.169 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:14.171 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:14.171 [main] INFO  CucumberHooks - Scenario ended: Validate quantity format : Entry value beyond available stock
+2025-07-25 17:33:14.171 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:33:14.260 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:14.260 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:14.264 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:14.264 [main] INFO  CucumberHooks - Scenario: Validate required fields: Selected items valid input
+2025-07-25 17:33:14.868 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:14.868 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:15.199 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:15.199 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:15.204 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:15.205 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:15.205 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:15.210 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:15.352 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:15.352 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:20.539 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:20.539 [main] INFO  CucumberHooks - Scenario ended: Validate required fields: Selected items valid input
+2025-07-25 17:33:20.539 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:33:20.621 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:20.621 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:20.641 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:20.641 [main] INFO  CucumberHooks - Scenario: Validate quantity format : Negative quantity values
+2025-07-25 17:33:21.241 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:21.241 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:21.822 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:21.822 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:21.826 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:21.828 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:21.828 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:21.834 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:21.957 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:21.957 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:27.159 [main] DEBUG CucumberHooks - Step finished: FAILED
+2025-07-25 17:33:27.159 [main] INFO  CucumberHooks - Scenario ended: Validate quantity format : Negative quantity values
+2025-07-25 17:33:27.159 [main] INFO  CucumberHooks - Final Status: FAILED
+2025-07-25 17:33:27.159 [main] WARN  CucumberHooks - Scenario failed. Capturing screenshot...
+2025-07-25 17:33:27.185 [main] INFO  CucumberHooks - Screenshot attached.
+2025-07-25 17:33:27.299 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:27.299 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:27.304 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:27.305 [main] INFO  CucumberHooks - Scenario: Validate show items : Display only selected items and their quantities
+2025-07-25 17:33:27.934 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:27.935 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:28.279 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:28.279 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:28.281 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:28.282 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:28.282 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:28.287 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:28.388 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:28.388 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:33.599 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:33.599 [main] INFO  CucumberHooks - Scenario ended: Validate show items : Display only selected items and their quantities
+2025-07-25 17:33:33.599 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:33:33.691 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:33.692 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:33.693 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:33.693 [main] INFO  CucumberHooks - Scenario: Validate Total Purchase Cost Calculation
+2025-07-25 17:33:34.341 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:34.344 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:34.687 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:34.687 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:34.691 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:34.692 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:34.692 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:34.698 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:34.808 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:34.808 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:34.844 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:34.844 [main] INFO  CucumberHooks - Scenario ended: Validate Total Purchase Cost Calculation
+2025-07-25 17:33:34.844 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:33:34.925 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:34.925 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:34.926 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:34.926 [main] INFO  CucumberHooks - Scenario: Validate show items : Hide the selected items section
+2025-07-25 17:33:35.549 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:35.549 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:35.854 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:35.854 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:35.858 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:33:35.859 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:33:35.859 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:33:35.868 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:33:35.988 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:35.988 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:51.586 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:51.586 [main] INFO  CucumberHooks - Scenario ended: Validate show items : Hide the selected items section
+2025-07-25 17:33:51.586 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:33:51.748 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:33:51.748 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:33:51.749 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:33:51.749 [main] INFO  CucumberHooks - Scenario: Validate show items : No items are selected
+2025-07-25 17:33:52.367 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:33:52.368 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:33:52.699 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:33:52.699 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:02.770 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:34:02.770 [main] INFO  CucumberHooks - Scenario ended: Validate show items : No items are selected
+2025-07-25 17:34:02.770 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:34:02.938 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:34:02.938 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:34:02.946 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:34:02.946 [main] INFO  CucumberHooks - Scenario: Validate required fields: Selecting no item with or without quantity
+2025-07-25 17:34:03.538 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:34:03.538 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:03.854 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:34:03.854 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:03.856 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:34:03.856 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:34:03.857 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:34:03.864 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:34:04.079 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:34:04.079 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:14.492 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:34:14.492 [main] INFO  CucumberHooks - Scenario ended: Validate required fields: Selecting no item with or without quantity
+2025-07-25 17:34:14.492 [main] INFO  CucumberHooks - Final Status: PASSED
+2025-07-25 17:34:14.649 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:34:14.649 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
+2025-07-25 17:34:14.660 [main] INFO  CucumberHooks - ===== SCENARIO START =====
+2025-07-25 17:34:14.661 [main] INFO  CucumberHooks - Scenario: Validate Total Purchase Cost for updated quantity
+2025-07-25 17:34:15.349 [main] INFO  CucumberHooks - WebDriver initialized. Headless = true
+2025-07-25 17:34:15.349 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:15.655 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:34:15.655 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:15.657 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-07-25 17:34:15.657 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-07-25 17:34:15.658 [main] DEBUG PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-07-25 17:34:15.661 [main] DEBUG POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-07-25 17:34:15.810 [main] DEBUG CucumberHooks - Step finished: PASSED
+2025-07-25 17:34:15.810 [main] DEBUG CucumberHooks - Step started...
+2025-07-25 17:34:21.035 [main] DEBUG CucumberHooks - Step finished: FAILED
+2025-07-25 17:34:21.035 [main] INFO  CucumberHooks - Scenario ended: Validate Total Purchase Cost for updated quantity
+2025-07-25 17:34:21.035 [main] INFO  CucumberHooks - Final Status: FAILED
+2025-07-25 17:34:21.035 [main] WARN  CucumberHooks - Scenario failed. Capturing screenshot...
+2025-07-25 17:34:21.052 [main] INFO  CucumberHooks - Screenshot attached.
+2025-07-25 17:34:21.162 [main] INFO  CucumberHooks - WebDriver session closed.
+2025-07-25 17:34:21.162 [main] INFO  CucumberHooks - ===== SCENARIO END =====
+
